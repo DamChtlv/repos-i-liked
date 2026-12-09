@@ -367,7 +367,7 @@
 
 ## Markdown 
 
-- [ferdium/ferdium-status](https://github.com/ferdium/ferdium-status) - 📈 Uptime monitor and status page for Ferdium, powered by @upptime
+- [ferdium/ferdium-status-upptime](https://github.com/ferdium/ferdium-status-upptime) - 📦 Legacy Ferdium status page powered by Upptime. Historical monitoring data preserved. Superseded by MonitorFlare.
 - [upptime/upptime](https://github.com/upptime/upptime) - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 
 ## Nunjucks 
