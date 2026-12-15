@@ -1350,7 +1350,7 @@
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [DavidFuchs/mcp-uptime-kuma](https://github.com/DavidFuchs/mcp-uptime-kuma) - A Model Context Protocol (MCP) server for Uptime Kuma version 2.
 - [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) - Your always-on AI coworkers that move between text, calls, and Slack.
-- [schlessera/webmcp-hackathon](https://github.com/schlessera/webmcp-hackathon) - 
+- [schlessera/webmcp-hackathon](https://github.com/schlessera/webmcp-hackathon) - Spokes — shared map built on WebMCP where people and their personal AI agents negotiate plans and agree on where to meet.
 - [ninjahawk/livenerf](https://github.com/ninjahawk/livenerf) - Benchmark for tracking model capability after release.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) - Removes 20+ patterns of AI slop from any piece of writing.
 - [Automattic/blocks-engine](https://github.com/Automattic/blocks-engine) - A collection of tools for generating, transforming, and materializing WordPress blocks.
